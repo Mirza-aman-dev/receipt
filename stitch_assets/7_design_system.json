@@ -1,0 +1,136 @@
+{
+  "name": "assets/944855b44d734057ad16d17ab0e66e1f",
+  "designSystem": {
+    "displayName": "Mirza Systematic",
+    "styleGuidelines": "## Brand & Style\nThe design system is anchored in a philosophy of **Technical Precision** and **Understated Luxury**. It targets professional accountants and business owners who value efficiency and institutional reliability. \n\nThe aesthetic is **Modern Corporate Minimalism**, blending the rigorous grid structures of fintech with the spacious, airy feel of high-end productivity tools. It avoids decorative flourishes, instead finding beauty in functional clarity: 1px hairlines, generous negative space, and a laser-focus on information hierarchy. The emotional response should be one of total control and absolute accuracy.\n\n## Layout & Spacing\nA strictly enforced **8px linear scale** governs all spatial relationships. \n- **Grid:** A 12-column fixed-width grid for desktop (max-width 1280px) to maintain a readable line length for financial reports.\n- **App Layout:** A fixed left sidebar (240px) with a fluid content area.\n- **Margins:** Generous page margins (32px+) prevent the UI from feeling \"crowded,\" reinforcing the premium positioning.\n- **Tables:** High-density data should maintain a row height of 48px, while standard views use 56px.\n\n## Elevation & Depth\nDepth is conveyed through **Low-Contrast Outlines** and **Tonal Layering** rather than heavy shadows.\n- **Flat Surfaces:** Primary interface elements exist on the same plane, separated by 1px borders in `#E5E7EB`.\n- **Active Elevation:** Only floating elements (dropdowns, modals) receive shadows. Shadows should be \"Stripe-style\": large blur radius (20-40px), very low opacity (4-8%), and a slight downward offset.\n- **Interactive States:** Buttons use a subtle 1px inner-border (stroke) to simulate a slight \"pressed\" or \"raised\" tactile feel.\n\n## Components\n- **Buttons:** Primary buttons use a solid indigo background with white text. Secondary buttons use a white background with a 1px border. All buttons have a height of 36px or 40px.\n- **Segmented Controls:** Used for toggling views (e.g., Monthly/Weekly). These are flat containers with a subtle background-gray and a white \"sliding\" active state.\n- **Data Tables:** The core of the system. Header rows use `#F9FAFB` background, `label-caps` typography, and 1px bottom borders. No vertical grid lines.\n- **Inputs:** Clean, 1px bordered boxes. On focus, the border transitions to the primary indigo with a subtle 2px outer glow (ring).\n- **Chips/Badges:** Used for status. Small text, medium weight, with low-opacity background tints of the semantic colors (e.g., light green background with dark green text for \"Paid\").\n- **Documentation/Receipt View:** A dedicated \"Paper\" component that mimics the physical receipt, using slightly different typography (Source Serif) to distinguish the output from the interface.",
+    "theme": {
+      "colorMode": "LIGHT",
+      "font": "INTER",
+      "roundness": "ROUND_FOUR",
+      "customColor": "#4f46e5",
+      "headlineFont": "INTER",
+      "bodyFont": "INTER",
+      "labelFont": "INTER",
+      "namedColors": {
+        "tertiary_fixed_dim": "#ffb695",
+        "on_tertiary_fixed_variant": "#7b2f00",
+        "surface_container_highest": "#e1e3e4",
+        "primary_container": "#4f46e5",
+        "on_primary": "#ffffff",
+        "on_error": "#ffffff",
+        "surface_container_high": "#e7e8e9",
+        "on_tertiary": "#ffffff",
+        "error": "#ba1a1a",
+        "on_secondary": "#ffffff",
+        "secondary": "#575e70",
+        "on_surface_variant": "#464555",
+        "on_secondary_fixed": "#141b2b",
+        "on_primary_fixed_variant": "#3323cc",
+        "error-rose": "#F43F5E",
+        "on_background": "#191c1d",
+        "warning-amber": "#F59E0B",
+        "on_primary_fixed": "#0f0069",
+        "outline_variant": "#c7c4d8",
+        "on_error_container": "#93000a",
+        "inverse_primary": "#c3c0ff",
+        "on_tertiary_fixed": "#351000",
+        "surface_tint": "#4d44e3",
+        "outline": "#777587",
+        "surface_container": "#edeeef",
+        "on_secondary_fixed_variant": "#404758",
+        "secondary_container": "#d9dff5",
+        "tertiary_fixed": "#ffdbcc",
+        "primary": "#3525cd",
+        "tertiary_container": "#a44100",
+        "background": "#f8f9fa",
+        "secondary_fixed": "#dce2f7",
+        "success-emerald": "#10B981",
+        "surface": "#f8f9fa",
+        "on_secondary_container": "#5c6274",
+        "on_primary_container": "#dad7ff",
+        "border-subtle": "#E5E7EB",
+        "secondary_fixed_dim": "#c0c6db",
+        "error_container": "#ffdad6",
+        "primary_fixed": "#e2dfff",
+        "surface_container_lowest": "#ffffff",
+        "surface_container_low": "#f3f4f5",
+        "text-muted": "#6B7280",
+        "surface_variant": "#e1e3e4",
+        "surface_dim": "#d9dadb",
+        "on_tertiary_container": "#ffd2be",
+        "inverse_surface": "#2e3132",
+        "on_surface": "#191c1d",
+        "inverse_on_surface": "#f0f1f2",
+        "surface-white": "#FFFFFF",
+        "tertiary": "#7e3000",
+        "primary_fixed_dim": "#c3c0ff",
+        "surface_bright": "#f8f9fa"
+      },
+      "designMd": "---\nname: Mirza Systematic\ncolors:\n  surface: '#f8f9fa'\n  surface-dim: '#d9dadb'\n  surface-bright: '#f8f9fa'\n  surface-container-lowest: '#ffffff'\n  surface-container-low: '#f3f4f5'\n  surface-container: '#edeeef'\n  surface-container-high: '#e7e8e9'\n  surface-container-highest: '#e1e3e4'\n  on-surface: '#191c1d'\n  on-surface-variant: '#464555'\n  inverse-surface: '#2e3132'\n  inverse-on-surface: '#f0f1f2'\n  outline: '#777587'\n  outline-variant: '#c7c4d8'\n  surface-tint: '#4d44e3'\n  primary: '#3525cd'\n  on-primary: '#ffffff'\n  primary-container: '#4f46e5'\n  on-primary-container: '#dad7ff'\n  inverse-primary: '#c3c0ff'\n  secondary: '#575e70'\n  on-secondary: '#ffffff'\n  secondary-container: '#d9dff5'\n  on-secondary-container: '#5c6274'\n  tertiary: '#7e3000'\n  on-tertiary: '#ffffff'\n  tertiary-container: '#a44100'\n  on-tertiary-container: '#ffd2be'\n  error: '#ba1a1a'\n  on-error: '#ffffff'\n  error-container: '#ffdad6'\n  on-error-container: '#93000a'\n  primary-fixed: '#e2dfff'\n  primary-fixed-dim: '#c3c0ff'\n  on-primary-fixed: '#0f0069'\n  on-primary-fixed-variant: '#3323cc'\n  secondary-fixed: '#dce2f7'\n  secondary-fixed-dim: '#c0c6db'\n  on-secondary-fixed: '#141b2b'\n  on-secondary-fixed-variant: '#404758'\n  tertiary-fixed: '#ffdbcc'\n  tertiary-fixed-dim: '#ffb695'\n  on-tertiary-fixed: '#351000'\n  on-tertiary-fixed-variant: '#7b2f00'\n  background: '#f8f9fa'\n  on-background: '#191c1d'\n  surface-variant: '#e1e3e4'\n  surface-white: '#FFFFFF'\n  border-subtle: '#E5E7EB'\n  success-emerald: '#10B981'\n  warning-amber: '#F59E0B'\n  error-rose: '#F43F5E'\n  text-muted: '#6B7280'\ntypography:\n  display-lg:\n    fontFamily: Inter\n    fontSize: 48px\n    fontWeight: '700'\n    lineHeight: 56px\n    letterSpacing: -0.02em\n  headline-md:\n    fontFamily: Inter\n    fontSize: 24px\n    fontWeight: '600'\n    lineHeight: 32px\n    letterSpacing: -0.01em\n  headline-sm:\n    fontFamily: Inter\n    fontSize: 18px\n    fontWeight: '600'\n    lineHeight: 28px\n  body-lg:\n    fontFamily: Inter\n    fontSize: 16px\n    fontWeight: '400'\n    lineHeight: 24px\n  body-md:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '400'\n    lineHeight: 20px\n  label-caps:\n    fontFamily: Inter\n    fontSize: 12px\n    fontWeight: '600'\n    lineHeight: 16px\n    letterSpacing: 0.05em\n  numeric-data:\n    fontFamily: Inter\n    fontSize: 14px\n    fontWeight: '500'\n    lineHeight: 20px\nrounded:\n  sm: 0.125rem\n  DEFAULT: 0.25rem\n  md: 0.375rem\n  lg: 0.5rem\n  xl: 0.75rem\n  full: 9999px\nspacing:\n  base: 8px\n  margin-page: 32px\n  gutter-grid: 24px\n  stack-sm: 4px\n  stack-md: 12px\n  stack-lg: 24px\n---\n\n## Brand & Style\nThe design system is anchored in a philosophy of **Technical Precision** and **Understated Luxury**. It targets professional accountants and business owners who value efficiency and institutional reliability. \n\nThe aesthetic is **Modern Corporate Minimalism**, blending the rigorous grid structures of fintech with the spacious, airy feel of high-end productivity tools. It avoids decorative flourishes, instead finding beauty in functional clarity: 1px hairlines, generous negative space, and a laser-focus on information hierarchy. The emotional response should be one of total control and absolute accuracy.\n\n## Colors\nThe palette is dominated by **Neutrals** to ensure financial data remains the focal point. \n- **Primary:** A sophisticated \"Tech Blue\" used sparingly for primary actions and active states.\n- **Surface:** A tiered white-on-off-white approach. The main background is a very light gray (`#F9FAFB`), while content containers use pure white (`#FFFFFF`) to create subtle depth.\n- **Typography:** Near-black (`#111827`) provides maximum contrast without the harshness of pure black.\n- **Semantics:** Emerald, Amber, and Rose are reserved strictly for status indicators (Paid, Pending, Overdue) and are utilized with low-saturation backgrounds for a refined look.\n\n## Typography\nThe design system utilizes **Inter** for its exceptional legibility and neutral, professional character. \n- **Financial Data:** Must always use `tabular-nums` (tnum) to ensure columns of figures align vertically in tables.\n- **Hierarchy:** Contrast is achieved through weight (Medium to Bold) rather than excessive size shifts.\n- **Labels:** Small, uppercase labels with slight letter-spacing are used for metadata and table headers to distinguish them from actionable content.\n\n## Layout & Spacing\nA strictly enforced **8px linear scale** governs all spatial relationships. \n- **Grid:** A 12-column fixed-width grid for desktop (max-width 1280px) to maintain a readable line length for financial reports.\n- **App Layout:** A fixed left sidebar (240px) with a fluid content area.\n- **Margins:** Generous page margins (32px+) prevent the UI from feeling \"crowded,\" reinforcing the premium positioning.\n- **Tables:** High-density data should maintain a row height of 48px, while standard views use 56px.\n\n## Elevation & Depth\nDepth is conveyed through **Low-Contrast Outlines** and **Tonal Layering** rather than heavy shadows.\n- **Flat Surfaces:** Primary interface elements exist on the same plane, separated by 1px borders in `#E5E7EB`.\n- **Active Elevation:** Only floating elements (dropdowns, modals) receive shadows. Shadows should be \"Stripe-style\": large blur radius (20-40px), very low opacity (4-8%), and a slight downward offset.\n- **Interactive States:** Buttons use a subtle 1px inner-border (stroke) to simulate a slight \"pressed\" or \"raised\" tactile feel.\n\n## Shapes\nThe shape language is **Soft (4px - 6px)**. This provides a modern, approachable edge while maintaining the \"technical\" feel of a professional tool. \n- **Buttons & Inputs:** 6px radius.\n- **Cards & Modals:** 8px radius.\n- **Checkboxes:** 4px radius. \nSharp corners are avoided to prevent a \"legacy software\" feel, but large radii (pills) are avoided to keep the system looking serious and structured.\n\n## Components\n- **Buttons:** Primary buttons use a solid indigo background with white text. Secondary buttons use a white background with a 1px border. All buttons have a height of 36px or 40px.\n- **Segmented Controls:** Used for toggling views (e.g., Monthly/Weekly). These are flat containers with a subtle background-gray and a white \"sliding\" active state.\n- **Data Tables:** The core of the system. Header rows use `#F9FAFB` background, `label-caps` typography, and 1px bottom borders. No vertical grid lines.\n- **Inputs:** Clean, 1px bordered boxes. On focus, the border transitions to the primary indigo with a subtle 2px outer glow (ring).\n- **Chips/Badges:** Used for status. Small text, medium weight, with low-opacity background tints of the semantic colors (e.g., light green background with dark green text for \"Paid\").\n- **Documentation/Receipt View:** A dedicated \"Paper\" component that mimics the physical receipt, using slightly different typography (Source Serif) to distinguish the output from the interface.",
+      "colorVariant": "FIDELITY",
+      "overridePrimaryColor": "#4f46e5",
+      "overrideSecondaryColor": "#111827",
+      "overrideNeutralColor": "#f9fafb",
+      "spacingScale": 2,
+      "typography": {
+        "headline-md": {
+          "fontFamily": "Inter",
+          "fontSize": "24px",
+          "fontWeight": "600",
+          "lineHeight": "32px",
+          "letterSpacing": "-0.01em"
+        },
+        "body-md": {
+          "fontFamily": "Inter",
+          "fontSize": "14px",
+          "fontWeight": "400",
+          "lineHeight": "20px"
+        },
+        "display-lg": {
+          "fontFamily": "Inter",
+          "fontSize": "48px",
+          "fontWeight": "700",
+          "lineHeight": "56px",
+          "letterSpacing": "-0.02em"
+        },
+        "numeric-data": {
+          "fontFamily": "Inter",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "lineHeight": "20px"
+        },
+        "body-lg": {
+          "fontFamily": "Inter",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "lineHeight": "24px"
+        },
+        "headline-sm": {
+          "fontFamily": "Inter",
+          "fontSize": "18px",
+          "fontWeight": "600",
+          "lineHeight": "28px"
+        },
+        "label-caps": {
+          "fontFamily": "Inter",
+          "fontSize": "12px",
+          "fontWeight": "600",
+          "lineHeight": "16px",
+          "letterSpacing": "0.05em"
+        }
+      },
+      "spacing": {
+        "margin-page": "32px",
+        "base": "8px",
+        "stack-lg": "24px",
+        "stack-sm": "4px",
+        "stack-md": "12px",
+        "gutter-grid": "24px"
+      },
+      "headlineFontFamily": "Inter",
+      "bodyFontFamily": "Inter",
+      "labelFontFamily": "Inter"
+    }
+  },
+  "version": "1"
+}

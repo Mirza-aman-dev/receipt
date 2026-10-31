@@ -1,0 +1,11 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // For this test environment, allow read/write access to all documents
+    // WARNING: This is not secure for production. Anyone with your project config can modify your database.
+    match /{document=**} {
+      allow read, write: if true;
+    }
+  }
+}

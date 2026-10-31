@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+
+<html class="h-full" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Create Receipt - Mirza Innovations</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary-fixed-variant": "#3323cc",
+                        "surface-container-lowest": "#ffffff",
+                        "error-rose": "#F43F5E",
+                        "border-subtle": "#E5E7EB",
+                        "secondary-fixed": "#dce2f7",
+                        "surface-tint": "#4d44e3",
+                        "inverse-surface": "#2e3132",
+                        "secondary-container": "#d9dff5",
+                        "outline": "#777587",
+                        "tertiary": "#7e3000",
+                        "on-error": "#ffffff",
+                        "on-tertiary-container": "#ffd2be",
+                        "primary-container": "#4f46e5",
+                        "surface-container-high": "#e7e8e9",
+                        "text-muted": "#6B7280",
+                        "tertiary-fixed-dim": "#ffb695",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#0f0069",
+                        "surface-variant": "#e1e3e4",
+                        "surface-container": "#edeeef",
+                        "tertiary-fixed": "#ffdbcc",
+                        "surface-bright": "#f8f9fa",
+                        "surface-container-low": "#f3f4f5",
+                        "surface-dim": "#d9dadb",
+                        "error-container": "#ffdad6",
+                        "secondary": "#575e70",
+                        "on-background": "#191c1d",
+                        "surface": "#f8f9fa",
+                        "on-primary-container": "#dad7ff",
+                        "primary": "#3525cd",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-secondary-fixed": "#141b2b",
+                        "tertiary-container": "#a44100",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#351000",
+                        "background": "#f8f9fa",
+                        "on-secondary-fixed-variant": "#404758",
+                        "success-emerald": "#10B981",
+                        "on-primary": "#ffffff",
+                        "surface-container-highest": "#e1e3e4",
+                        "primary-fixed": "#e2dfff",
+                        "on-tertiary-fixed-variant": "#7b2f00",
+                        "on-surface": "#191c1d",
+                        "surface-white": "#FFFFFF",
+                        "outline-variant": "#c7c4d8",
+                        "on-tertiary": "#ffffff",
+                        "inverse-primary": "#c3c0ff",
+                        "warning-amber": "#F59E0B",
+                        "on-error-container": "#93000a",
+                        "secondary-fixed-dim": "#c0c6db",
+                        "on-surface-variant": "#464555",
+                        "primary-fixed-dim": "#c3c0ff",
+                        "on-secondary-container": "#5c6274"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-page": "32px",
+                        "stack-sm": "4px",
+                        "gutter-grid": "24px",
+                        "stack-lg": "24px",
+                        "stack-md": "12px",
+                        "base": "8px"
+                    },
+                    "fontFamily": {
+                        "numeric-data": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-sm": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "body-md": ["Inter"],
+                        "label-caps": ["Inter"]
+                    },
+                    "fontSize": {
+                        "numeric-data": ["14px", { "lineHeight": "20px", "fontWeight": "500" }],
+                        "display-lg": ["48px", { "lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-sm": ["18px", { "lineHeight": "28px", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "body-lg": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+                        "body-md": ["14px", { "lineHeight": "20px", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "600" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .icon-fill {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background h-full font-body-md overflow-x-hidden">
+<!-- Top Navigation (Mobile App Bar style for transaction screen) -->
+<header class="bg-surface-white border-b border-border-subtle sticky top-0 z-50">
+<div class="flex justify-between items-center w-full px-4 h-14">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container rounded-full transition-colors">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+<h1 class="text-headline-sm font-headline-sm text-primary font-bold">New Receipt</h1>
+<button class="text-primary font-label-caps text-label-caps hover:text-primary-container transition-colors p-2">
+                SAVE
+            </button>
+</div>
+</header>
+<main class="pb-32">
+<!-- Receipt Info Section -->
+<section class="p-4 bg-surface-white mb-2 border-b border-border-subtle">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-headline-sm font-headline-sm">Receipt Details</h2>
+<div class="text-on-surface-variant font-numeric-data text-numeric-data">#RCT-2024-089</div>
+</div>
+<div class="space-y-4">
+<div>
+<label class="block text-label-caps font-label-caps text-on-surface-variant mb-1">Date</label>
+<div class="relative">
+<input class="w-full bg-surface border border-border-subtle rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="date" value="2024-10-24"/>
+<span class="material-symbols-outlined absolute right-3 top-2.5 text-on-surface-variant pointer-events-none" data-icon="calendar_today">calendar_today</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Customer Section -->
+<section class="p-4 bg-surface-white mb-2 border-y border-border-subtle">
+<div class="flex justify-between items-center mb-4">
+<h2 class="text-headline-sm font-headline-sm">Customer</h2>
+<button class="text-primary text-body-md font-body-md flex items-center gap-1 hover:bg-surface p-1 rounded transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span> New
+                </button>
+</div>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-2.5 text-on-surface-variant" data-icon="search">search</span>
+<input class="w-full bg-surface border border-border-subtle rounded pl-10 pr-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Select customer..." type="text"/>
+</div>
+<!-- Selected Customer Card (Mock) -->
+<div class="mt-4 p-3 border border-border-subtle rounded-lg flex items-start gap-3 bg-surface-bright hidden">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-bold">
+                    AC
+                </div>
+<div>
+<div class="font-bold text-body-lg">Acme Corp</div>
+<div class="text-on-surface-variant text-body-md">billing@acmecorp.com</div>
+</div>
+</div>
+</section>
+<!-- Line Items Section -->
+<section class="p-4 bg-surface-white mb-2 border-y border-border-subtle">
+<h2 class="text-headline-sm font-headline-sm mb-4">Items</h2>
+<!-- Empty State / Add First Item -->
+<button class="w-full border-2 border-dashed border-border-subtle rounded-lg p-6 flex flex-col items-center justify-center text-on-surface-variant hover:bg-surface hover:border-primary transition-all group">
+<span class="material-symbols-outlined text-4xl mb-2 group-hover:text-primary transition-colors" data-icon="add_circle">add_circle</span>
+<span class="font-label-caps text-label-caps group-hover:text-primary transition-colors">ADD LINE ITEM</span>
+</button>
+</section>
+<!-- Financial Summary Section -->
+<section class="p-4 bg-surface-white mb-2 border-y border-border-subtle">
+<h2 class="text-headline-sm font-headline-sm mb-4">Summary</h2>
+<div class="space-y-3">
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span>Subtotal</span>
+<span class="font-numeric-data text-numeric-data">$0.00</span>
+</div>
+<div class="flex justify-between items-center text-body-md font-body-md text-on-surface-variant">
+<span>Tax (0%)</span>
+<span class="font-numeric-data text-numeric-data">$0.00</span>
+</div>
+<div class="pt-3 border-t border-border-subtle flex justify-between items-center">
+<span class="font-headline-sm text-headline-sm font-bold">Total</span>
+<span class="font-headline-sm text-headline-sm font-bold text-primary">$0.00</span>
+</div>
+</div>
+</section>
+<!-- Notes Section -->
+<section class="p-4 bg-surface-white border-y border-border-subtle">
+<h2 class="text-headline-sm font-headline-sm mb-2">Notes</h2>
+<textarea class="w-full bg-surface border border-border-subtle rounded px-3 py-2 text-body-md font-body-md focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" placeholder="Optional notes for customer..." rows="3"></textarea>
+</section>
+</main>
+<!-- Fixed Bottom Actions -->
+<div class="fixed bottom-0 left-0 w-full bg-surface-white border-t border-border-subtle p-4 shadow-[0_-4px_20px_rgba(0,0,0,0.05)] z-40 flex gap-3">
+<button class="flex-1 bg-surface-white border border-border-subtle text-on-surface font-label-caps text-label-caps h-10 rounded flex items-center justify-center gap-2 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="visibility">visibility</span>
+            PREVIEW
+        </button>
+<button class="flex-1 bg-primary text-on-primary font-label-caps text-label-caps h-10 rounded flex items-center justify-center gap-2 shadow-sm hover:bg-primary-container transition-colors">
+<span class="material-symbols-outlined text-[18px]" data-icon="send">send</span>
+            ISSUE
+        </button>
+</div>
+</body></html>
